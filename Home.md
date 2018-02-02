@@ -1,7 +1,11 @@
                                               ** ### ICP-3 SUBMISSION ### **
 
 **ICP GROUP ID - 8-1**
+
 **MEMBER 1 - RATNAVALLI AVASARALA (CLASS ID "2")**
+
+Wiki link - https://github.com/ratnavalli24/ICP_3/wiki
+
 **MEMBER 2 - SINDHUJA THOUTULA (CLASS ID "43")**
 
 1.Create your own necessary keys (Edamam and IBM Watson text to speech API’s) to complete assignment. 
@@ -24,6 +28,5 @@ Code used to run the Mashup for the two URLs is as follows :
 ![](https://github.com/SindhujaThoutula/ICP---3-/blob/master/DOCUMENT/CODE.PNG)
 ![](https://github.com/SindhujaThoutula/ICP---3-/blob/master/DOCUMENT/CODE2.PNG)
 
-SOURCE :
-![](https://github.com/SindhujaThoutula/ICP---3-/tree/master/SOURCE)
+SOURCE :https://github.com/SindhujaThoutula/ICP---3-/tree/master/SOURCE
 
